@@ -1,0 +1,21 @@
+name: DailyStreak
+version: '1.0-SNAPSHOT'
+main: de.einesel.dailyStreak.DailyStreak
+api-version: '1.21'
+authors: [ einEsel_ ]
+description: Daily login streak rewards with a level tree and admin GUI.
+depend: [ Vault ]
+commands:
+  daily:
+    description: Open the DailyStreak GUI.
+    usage: /daily
+    permission: dailystreak.use
+  dailystreak:
+    description: Admin commands for DailyStreak.
+    usage: /dailystreak admin|reset <player>|reload
+    permission: dailystreak.admin
+permissions:
+  dailystreak.use:
+    default: true
+  dailystreak.admin:
+    default: op

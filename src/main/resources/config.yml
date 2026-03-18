@@ -1,0 +1,4 @@
+max-streak: 30
+use-grace-period: false
+grace-hours: 6
+economy: true
